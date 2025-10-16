@@ -1,0 +1,14 @@
+{
+  "name": "whimsical-diagram-analyzer",
+  "version": "1.0.0",
+  "description": "Extract step-by-step process flows and SQL queries from Whimsical diagrams using Playwright automation",
+  "author": {
+    "name": "Qred",
+    "email": "dev@qred.com"
+  },
+  "homepage": "https://github.com/qredms/test-plugins",
+  "repository": "https://github.com/qredms/test-plugins",
+  "keywords": ["whimsical", "diagram", "documentation", "sql", "playwright"],
+  "commands": "./commands/",
+  "agents": "./agents/"
+}

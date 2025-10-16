@@ -1,0 +1,15 @@
+{
+  "name": "qred-tools",
+  "owner": {
+    "name": "Qred Development Team",
+    "email": "dev@qred.com",
+    "url": "https://github.com/qredms"
+  },
+  "plugins": [
+    {
+      "name": "whimsical-diagram-analyzer",
+      "source": "./",
+      "description": "Extract step-by-step process flows and SQL queries from Whimsical diagrams"
+    }
+  ]
+}
