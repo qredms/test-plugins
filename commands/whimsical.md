@@ -1,47 +1,28 @@
-# Whimsical Diagram Analysis Commands
+---
+description: Analyze Whimsical diagrams to extract step-by-step process flows, SQL queries, and business logic
+argument-hint: <whimsical-url>
+---
 
-Analyze Whimsical diagrams to extract step-by-step process flows, SQL queries, and business logic.
+Analyze the Whimsical diagram at this URL and generate comprehensive step-by-step documentation:
 
-## /whimsical <url>
+**URL**: $ARGUMENTS
 
-Analyze a Whimsical diagram and generate step-by-step documentation.
-
-**Usage:**
-```
-/whimsical https://whimsical.com/diagram-id@position-anchor
-```
-
-**What it does:**
-1. Launches the whimsical-analyzer agent
-2. Opens the Whimsical URL using Playwright
-3. Extracts text content, SQL queries, and flow logic
-4. Generates structured documentation with:
-   - Numbered steps
-   - SQL queries in code blocks
-   - Parameter descriptions
+Use the `whimsical-analyzer` agent to:
+1. Navigate to the Whimsical URL using Playwright browser automation
+2. Extract all text content, SQL queries, and flow logic from the diagram
+3. Click on comment indicators to reveal SQL queries and annotations
+4. Generate structured documentation with:
+   - Numbered process steps
+   - SQL queries in formatted code blocks
+   - Parameter descriptions (e.g., `${parameter}$`)
    - Conditional logic as sub-steps
    - Expected results and example data
 
-**Example:**
-```
-/whimsical https://whimsical.com/card-payment-reminder-service-LBsD3XPuTW28dh4YSpLsKL@or4CdLRbgroRqyaVruR2WLnvuqmCunCQmx2yzf7z9
-```
+**CRITICAL**: Follow all validation rules in the agent:
+- Extract ONLY what is visible in the diagram
+- Use EXACT table and column names from the diagram
+- Never fabricate or assume content
+- Validate extraction against screenshots
+- Report partial extractions rather than guessing
 
-**Output Format:**
-```markdown
-1. Step description
-```sql
-SELECT * FROM table WHERE condition;
-```
-Expected results: ...
-
-2. Next step
-   2.1 Sub-step or conditional
-   2.2 Another sub-step
-
-3. Continue...
-```
-
----
-
-Use the whimsical-analyzer agent to extract and document process flows from Whimsical diagrams. Provide the full Whimsical URL including the position anchor (@...) to focus on a specific section.
+Launch the whimsical-analyzer agent to process this URL.

@@ -1,5 +1,7 @@
 {
   "name": "qred-tools",
+  "version": "1.0.0",
+  "description": "Qred development tools for Claude Code including diagram analysis and documentation generation",
   "owner": {
     "name": "Qred Development Team",
     "email": "dev@qred.com",
@@ -8,8 +10,9 @@
   "plugins": [
     {
       "name": "whimsical-diagram-analyzer",
+      "version": "1.0.1",
       "source": "./",
-      "description": "Extract step-by-step process flows and SQL queries from Whimsical diagrams"
+      "description": "Extract step-by-step process flows and SQL queries from Whimsical diagrams using Playwright automation"
     }
   ]
 }
