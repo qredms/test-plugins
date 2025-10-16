@@ -10,9 +10,6 @@
   "homepage": "https://github.com/qredms/test-plugins",
   "repository": "https://github.com/qredms/test-plugins",
   "keywords": ["whimsical", "diagram", "documentation", "sql", "playwright"],
-  "commands": "commands",
-  "agents": "agents",
-  "requirements": {
-    "mcpServers": ["playwright"]
-  }
+  "commands": ["./commands/whimsical.md"],
+  "agents": ["./agents/whimsical-analyzer.md"]
 }
