@@ -11,5 +11,15 @@
   "repository": "https://github.com/qredms/test-plugins",
   "keywords": ["whimsical", "diagram", "documentation", "sql", "playwright"],
   "commands": ["./commands/whimsical.md"],
-  "agents": ["./agents/whimsical-analyzer.md"]
+  "agents": ["./agents/whimsical-analyzer.md"],
+  "mcp": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@executeautomation/playwright-mcp-server"]
+    },
+    "serena": {
+      "command": "npx",
+      "args": ["-y", "@serena/mcp-server"]
+    }
+  }
 }
